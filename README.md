@@ -260,15 +260,21 @@ Open the local URL displayed by Vite, usually:
 
 
 
-\## 🧪 Testing
+## 🧪 Testing
 
+Backend API endpoints were tested using Postman during development.
 
+The following core end-to-end workflows were manually verified:
 
-Backend API endpoints have been tested using Postman during development.
+- Admin login
+- Admin creates and assigns a task to a developer
+- Developer login and views assigned tasks
+- Developer updates task status
+- Developer reports an issue
+- Admin views and resolves the reported issue
+- Task and issue data persist after page refresh
 
-
-
-End-to-end frontend testing and final verification are pending.
+**Testing Status:** Core application workflows successfully verified. Additional edge-case, security, and automated testing remain as future improvements.
 
 
 
