@@ -291,6 +291,19 @@ The following core end-to-end workflows were manually verified:
 \- Environment variables for sensitive configuration
 
 \- `.env` and `node\_modules` excluded through `.gitignore`
+## 📸 Application Screenshots
+
+### 1. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 2. Developer Dashboard
+![Developer Dashboard](screenshots/developer-dashboard.png)
+
+### 3. Task Creation and Assignment
+![Task Assignment](screenshots/task-assignment.png)
+
+### 4. Issue Reporting and Management
+![Issue Management](screenshots/issue-management.png)
 
 
 
